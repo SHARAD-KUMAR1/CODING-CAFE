@@ -15,3 +15,15 @@
 7. Git created the commit and summarized the file changes. It reported **2 files changed**: `README.md` and `.gitignore`.
 
 8. The first seven characters are the abbreviated commit hash, a short identifier for the commit. It lets me refer to or find that commit without typing its full hash.
+
+9. The four steps are edit a file, check the working tree with `git status`, stage the intended change with `git add`, and save it in history with `git commit`.
+
+10. `README.md` is a conventional project introduction that GitHub and many other tools display automatically on the repository front page. Keeping it at the root makes it easy for visitors to find.
+
+11. `gh auth login` signs the GitHub CLI into my account and sets up Git to use that authentication for HTTPS. Git can then authorize pushes using the saved sign-in instead of asking for an account password.
+
+12. The front page shows `README.md` as formatted Markdown because GitHub automatically renders that conventional file as the repository introduction.
+
+13. Pushing does not change my local commits or their order. It copies the commits to GitHub and updates the remote branch to point to that history.
+
+14. A private repository exists on GitHub but can be seen only by its owner and people granted access, such as the TAs. If a repository does not exist on GitHub, there is no project page or repository URL to access.
